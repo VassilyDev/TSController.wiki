@@ -7,7 +7,7 @@ The setBrake(value, mode) function requires a value between 0 and 1000.
 Available operation modes are: BRAKE_NORMAL and BRAKE_EXTENDED.
 
 ### Configuration table
-| Locomotive    | Rregulator           | Train brake |
+| Locomotive    | Regulator           | Train brake |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
