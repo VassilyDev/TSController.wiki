@@ -12,3 +12,4 @@ Available operation modes are: BRAKE_NORMAL and BRAKE_EXTENDED.
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
+Please open a pull request if you wish a locomotive to be added to the list.
