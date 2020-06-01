@@ -5,3 +5,5 @@ Available operation modes are: THROTTLE_NORMAL and THROTTLE_REDUCED.
 ### Train brakes
 The setBrake(value, mode) function requires a value between 0 and 1000.
 Available operation modes are: BRAKE_NORMAL and BRAKE_EXTENDED.
+
+### Configuration table
