@@ -9,8 +9,8 @@ Available operation modes are: BRAKE_NORMAL and BRAKE_EXTENDED.
 ### Configuration table
 | Locomotive    | Regulator           | Train brake |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| BR101      | THROTTLE_NORMAL  | BRAKE_NORMAL |
+| BR294      | THROTTLE_NORMAL  |  ???         |
+| Class 47   | are neat      |    $1 |
 
 _Please open a pull request if you wish a locomotive to be added to the list._
