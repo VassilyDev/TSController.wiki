@@ -9,8 +9,10 @@ Available operation modes are: BRAKE_NORMAL and BRAKE_EXTENDED.
 ### Configuration table
 | Locomotive    | Regulator           | Train brake |
 | ------------- |:-------------:| -----:|
-| BR101      | THROTTLE_NORMAL  | BRAKE_NORMAL   |
-| BR294      | THROTTLE_NORMAL  |  ???           |
-| Class 47   | THROTTLE_MINIMAL | BRAKE_EXTENDED |
+| BR101      | THROTTLE_NORMAL  | BRAKE_NORMAL    |
+| BR294      | THROTTLE_NORMAL  |  ???            |
+| Class 47   | THROTTLE_MINIMAL | BRAKE_EXTENDED' |
+| Class 101 DMU  | THROTTLE_MINIMAL | BRAKE_NORMAL   |
+| Class 166 DMU  | THROTTLE_MINIMAL | BRAKE_NORMAL   |
 
 _Please open a pull request if you wish a locomotive to be added to the list._
