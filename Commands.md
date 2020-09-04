@@ -6,6 +6,9 @@ Here is a list of available commands. I am working on getting most of the key bi
 | horn()             | SPACE  | Sound horn                   |
 | engineStart()      | Z      | Start/Stop locomotive engine |
 | toggleWipers()     | V      | On/Off wipers                |
+| toggleSander()     | X      | Temporary sand release       |
+| deadManConfirm     | Q      | Deadman button               |
+| emergencyBrake()   | BCKSP  | Emergency brake activation   |
 | togglePantograph() | P      | Up/Down pantograph           |
 | setThrottle(n, mode) | A/D  | Set regulator                |
 | setBrake(n, mode) |         | Set train brake              |
