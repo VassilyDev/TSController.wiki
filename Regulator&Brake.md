@@ -11,8 +11,10 @@ Available operation modes are: BRAKE_NORMAL and BRAKE_EXTENDED.
 | ------------- |:-------------:| -----:|
 | BR101      | THROTTLE_NORMAL  | BRAKE_NORMAL    |
 | BR294      | THROTTLE_NORMAL  |  ???            |
-| Class 47   | THROTTLE_MINIMAL | BRAKE_EXTENDED' |
+| Class 47   | THROTTLE_MINIMAL | BRAKE_EXTENDED  |
 | Class 101 DMU  | THROTTLE_MINIMAL | BRAKE_NORMAL   |
-| Class 166 DMU  | THROTTLE_MINIMAL | BRAKE_NORMAL   |
+| Class 37  | THROTTLE_MINIMAL | BRAKE_NORMAL   |
+| Class 166 DMU  | NOT SUPPORTED | NOT SUPPORTED  |
 
+Please note that steam engines are not currently supported.
 _Please open a pull request if you wish a locomotive to be added to the list._
