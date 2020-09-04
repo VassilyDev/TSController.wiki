@@ -13,7 +13,9 @@ Available operation modes are: BRAKE_NORMAL and BRAKE_EXTENDED.
 | Class 101 DMU  | THROTTLE_MINIMAL | BRAKE_NORMAL   |
 | Class 801  | THROTTLE_MINIMAL | NOT_REQ   |
 | DASH 8-40 CW  | THROTTLE_MINIMAL | BRAKE_NORMAL   |
-| ICE 3M  | THROTTLE_MINIMAL | BRAKE_NORMAL   |
+| ICE 3M  | THROTTLE_MINIMAL | BRAKE_EXTENDED   |
+| 8-12 Allegra  | THROTTLE_REDUCED | BRAKE_EXTENDED   |
+| V200  |  ??? | BRAKE_NORMAL  |
 | GE P42DC     | ???  | ???    |
 | BR294      | THROTTLE_NORMAL  |  ???            |
 | Class 47   | ??? | BRAKE_NORMAL  |
