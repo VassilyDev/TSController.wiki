@@ -11,7 +11,7 @@ Available operation modes are: BRAKE_NORMAL and BRAKE_EXTENDED.
 | ------------- |:-------------:| -----:|
 | BR101      | THROTTLE_NORMAL  | BRAKE_NORMAL    |
 | Class 101 DMU  | THROTTLE_MINIMAL | BRAKE_NORMAL   |
-| Class 801  | THROTTLE_MINIMAL | BRAKE_NORMAL   |
+| Class 801  | THROTTLE_MINIMAL | NOT_REQ   |
 | BR294      | THROTTLE_NORMAL  |  ???            |
 | Class 47   | ??? | BRAKE_NORMAL  |
 | Class 37  | ??? | ???   |
